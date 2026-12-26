@@ -38,13 +38,6 @@ I designed the **OWL ontology**, wrote the **Python extraction pipeline** and bu
 
 For this **16-page datasheet**, all **685 expected positive records** matched the reference. I kept three unresolved cases, as expected. The final graph contained **9,161 assertions**. Across **325 test cases**, PyOxigraph and GraphDB returned the same answers and source evidence.
 
-- **A cell’s colour tells you whether an option is available.** I used a vision-language model to interpret the legend and Python to check colours and positions in the PDF. That let me distinguish standard, optional and on-request configurations.
-- **The manufacturer's name was inside a logo.** SHACL caught the missing name in my first run. I added cover OCR, checked the result against the publication details and verified that the fix added one fact without changing the other 9,160.
-
-## What I verified
-
-For this **16-page datasheet**, all **685 expected positive records** matched the reference. I kept three unresolved cases, as expected. The final graph contained **9,161 assertions**. Across **325 test cases**, PyOxigraph and GraphDB returned the same answers and source evidence.
-
 ## Let's talk
 
 This repository hosts the interactive demo. The source code for the extraction and knowledge graph pipeline is private.
