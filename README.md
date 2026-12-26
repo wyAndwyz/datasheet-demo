@@ -36,7 +36,18 @@ I designed the **OWL ontology**, wrote the **Python extraction pipeline** and bu
 
 ## What I verified
 
-For this **16-page datasheet**, all **685 expected positive records** matched the reference. I kept three unresolved cases, as expected. The final graph contained **9,161 assertions**. Across **325 test cases**, PyOxigraph and GraphDB returned the same answers and source evidence.
+I checked the results for one 16-page datasheet at four points:
+
+| Check | Result | What it means |
+| --- | --- | --- |
+| Table cells recovered | **468 of 468** | Every colour-coded availability cell was found, with its position in the PDF. |
+| Records matched | **685 of 685** | Every expected product property and capability matched the reference. |
+| Graph validated | **9,161 assertions, 0 violations** | All extracted facts passed the SHACL rules. |
+| Queries compared | **325 of 325** | PyOxigraph and GraphDB returned the same answers and source evidence. |
+
+Three entries stay unresolved on purpose. Two pressure values are printed as a dash, and one temperature limit contradicts itself: the datasheet gives +140 °C as +355 °F, but 140 °C is 284 °F. The graph marks them as uncertain instead of guessing.
+
+**Scope:** these results cover one datasheet. The reference has not been reviewed by a second person yet, so they do not show how the pipeline performs on other documents.
 
 ## Let's talk
 
